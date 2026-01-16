@@ -1,0 +1,127 @@
+import { DOC_CREATION } from './Form01.js';
+import { DOC_APPROVAL } from './Form02.js';
+import { TRAINING_SCHEDULE } from './Form04.js';
+import { FILE_DELIVERY_FORM } from './Form05.js';
+import { INCOMING_RECORDS } from './Form06.js';
+import { ACCESS_AUTHORIZATION } from './Form07.js';
+import { FILE_CLOSING } from './Form08.js';
+import { RISK_ASSESSMENT } from './Form09.js';
+import { OUTGOING_REGISTRATION } from './Form10.js';
+import { DISCIPLINARY_CHARGE } from './Form11.js';
+import { MASTER_LIST_DOC } from './Form12.js';
+import { SERVICE_REQUEST } from './Form14.js';
+import { CORRECTIVE_ACTION } from './Form15.js';
+import { ANNUAL_AUDIT_PROGRAM } from './Form16.js';
+import { INTERNAL_QUALITY_AUDIT } from './Form17.js';
+import { INTERNAL_AUDIT_REPORT } from './Form18.js';
+import { NON_CONFORMANCE_REPORT } from './Form19.js';
+import { ROOT_CAUSE_ANALYSIS } from './Form20.js';
+import { NC_CLEARANCE } from './Form21.js';
+import { DISCIPLINE_WITNESS } from './Form22.js';
+import { COMPLAINT_LOG } from './Form23.js';
+import { COMPLAINT_APP } from './Form24.js';
+import { COMPLAINT_RESOLUTION } from './Form25.js';
+import { MEETING_ATTENDANCE } from './Form26.js';
+import { DOC_DISTRIBUTION } from './Form27.js';
+import { FILE_CODING } from './Form28.js';
+import { DOC_RELEASE } from './Form29.js';
+import { RECORD_DISPOSAL } from './Form30.js';
+import { COMMUNICATION_PLAN } from './Form31.js';
+import { MANAGEMENT_DECISION_FOLLOWUP } from './Form32.js';
+import { QMS_MONITORING } from './Form33.js';
+import { RISK_EVALUATION } from './Form34.js';
+import { RISK_IDENTIFICATION } from './Form35.js';
+import { RISK_REGISTRATION } from './Form36.js';
+import { RISK_SUMMARY } from './Form37.js';
+import { SERVICE_FOLLOWUP } from './Form38.js';
+import { ORDER_ACCEPTANCE } from './Form39.js';
+import { ORDER_MODIFICATION } from './Form40.js';
+import { ORDER_REJECTION } from './Form41.js';
+import { CUST_REQ_REGISTRATION } from './Form42.js';
+import { CUST_SATISFACTION_REPORT } from './Form43.js';
+import { CUST_SURVEY_PLAN } from './Form44.js';
+import { SERVICE_REALIZATION_MONITORING } from './Form45.js';
+import { QUALITY_OBJECTIVE_PLANNING } from './Form46.js';
+import { QUALITY_OBJ_EVALUATION } from './Form47.js';
+import { TRAINEE_ATTENDANCE } from './Form48.js';
+import { DOC_RECORDS_INDEX } from './Form49.js';
+import { RECORDS_DISPOSAL_REQ } from './Form50.js';
+import { DISCIPLINARY_SUMMONS_OFFICER } from './Form51.js';
+import { MEETING_NOTIFICATION } from './Form52.js';
+import { TELEPHONE_SLIP_1 } from './Form53.js';
+import { DISCIPLINARY_WITNESS_HEARING } from './Form54.js';
+import { INTER_OFFICE_MEMO } from './Form55.js';
+import { TELEPHONE_SLIP_2 } from './Form56.js';
+import { PROCESS_REGISTRATION } from './Form57.js';
+import { COMMUNICATION_REPORT } from './Form58.js';
+import { EMPLOYEE_DISCIPLINARY_SUMMONS } from './Form59.js';
+import { COMPLAINT_SUBMISSION } from './Form60.js';
+import { COMPLAINT_DEFENDANT_SUMMONS } from './Form61.js';
+import { COMPLAINT_APPLICANT_SUMMONS } from './Form62.js';
+import { COMPLAINT_WITNESS_SUMMONS } from './Form63.js';
+import { COMPLAINT_WITNESS_HEARING } from './Form64.js';
+
+export const formDefinitions = {
+  DOC_CREATION,
+  DOC_APPROVAL,
+  TRAINING_SCHEDULE,
+  FILE_DELIVERY_FORM,
+  INCOMING_RECORDS,
+  ACCESS_AUTHORIZATION,
+  FILE_CLOSING,
+  RISK_ASSESSMENT,
+  OUTGOING_REGISTRATION,
+  DISCIPLINARY_CHARGE,
+  MASTER_LIST_DOC,
+  SERVICE_REQUEST,
+  CORRECTIVE_ACTION,
+  ANNUAL_AUDIT_PROGRAM,
+  INTERNAL_QUALITY_AUDIT,
+  INTERNAL_AUDIT_REPORT,
+  NON_CONFORMANCE_REPORT,
+  ROOT_CAUSE_ANALYSIS,
+  NC_CLEARANCE,
+  DISCIPLINE_WITNESS,
+  COMPLAINT_LOG,
+  COMPLAINT_APP,
+  COMPLAINT_RESOLUTION,
+  MEETING_ATTENDANCE,
+  DOC_DISTRIBUTION,
+  FILE_CODING,
+  DOC_RELEASE,
+  RECORD_DISPOSAL,
+  COMMUNICATION_PLAN,
+  MANAGEMENT_DECISION_FOLLOWUP,
+  QMS_MONITORING,
+  RISK_EVALUATION,
+  RISK_IDENTIFICATION,
+  RISK_REGISTRATION,
+  RISK_SUMMARY,
+  SERVICE_FOLLOWUP,
+  ORDER_ACCEPTANCE,
+  ORDER_MODIFICATION,
+  ORDER_REJECTION,
+  CUST_REQ_REGISTRATION,
+  CUST_SATISFACTION_REPORT,
+  CUST_SURVEY_PLAN,
+  SERVICE_REALIZATION_MONITORING,
+  QUALITY_OBJECTIVE_PLANNING,
+  QUALITY_OBJ_EVALUATION,
+  TRAINEE_ATTENDANCE,
+  DOC_RECORDS_INDEX,
+  RECORDS_DISPOSAL_REQ,
+  DISCIPLINARY_SUMMONS_OFFICER,
+  MEETING_NOTIFICATION,
+  TELEPHONE_SLIP_1,
+  DISCIPLINARY_WITNESS_HEARING,
+  INTER_OFFICE_MEMO,
+  TELEPHONE_SLIP_2,
+  PROCESS_REGISTRATION,
+  COMMUNICATION_REPORT,
+  EMPLOYEE_DISCIPLINARY_SUMMONS,
+  COMPLAINT_SUBMISSION,
+  COMPLAINT_DEFENDANT_SUMMONS,
+  COMPLAINT_APPLICANT_SUMMONS,
+  COMPLAINT_WITNESS_SUMMONS,
+  COMPLAINT_WITNESS_HEARING
+};
